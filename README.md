@@ -1,27 +1,7 @@
 # MASPIC
-
-Personal portfolio and creative identity of Masoud Vahidi.
-
-- Website: https://maspic.ir
-- Repository: sgexir/maspic
-- Hosting: Cloudflare Workers Static Assets
-- Languages: Persian (/) and English (/en/)
-
+Professional personal portfolio of Masoud Vahidi. The website is bilingual (Persian and English) and hosted via Cloudflare Workers Static Assets.
 ## Build
-
-Requires Node.js 20+. No third-party runtime dependencies.
-
-```bash
-npm run build
-```
-
-Copies `public/` into `dist/`. Cloudflare Workers Builds: `npm run build` then the existing static-assets deploy command. The package also provides `npm run deploy` using the Cloudflare CLI.
-
+Requires Node.js 20+. Run `npm run build` to copy `public/` to `dist/`. Cloudflare Workers Builds deploys the static assets using the existing configuration.
 ## Content
-
-Edit `public/index.html` and `public/en/index.html` together to maintain translation parity. Shared styling and interaction live in `public/assets/style.css`, `theme.js` and `app.js`.
-Project art is conceptual, not a screenshot; the hero is a generated abstract design asset, not a personal photograph. Local fonts are licensed under OFL; license notices are alongside the font files.
-
-Career history, education, certifications, original photography and personal contact details must be supplied by the owner before publication. No contact submission is implemented. Both pages intentionally remain noindex and robots.txt blocks crawling during design review. Enable indexing only when the owner approves content.
-
-The site uses no analytics or third-party scripts. Theme preference is stored locally. The Cloudflare custom domain configuration is managed separately.
+Edit `public/index.html` and `public/en/index.html` together. The public CV is based on the owner's June 2026 résumé and current CEO role; private contact details and other sensitive personal details are intentionally excluded. The supplied portrait is stored unchanged at `public/assets/portrait.webp`. The English dates represent approximate Gregorian equivalents of the Persian calendar periods. Local fonts are licensed under OFL; notices are alongside the font files.
+Both pages intentionally remain noindex and robots.txt blocks crawling during design review. Enable indexing only when the owner approves content. No tracking, analytics or third-party scripts are used.
