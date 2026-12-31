@@ -3,24 +3,25 @@
 Personal portfolio and creative identity of Masoud Vahidi.
 
 - Website: https://maspic.ir
-- Hosting: Cloudflare Workers Static Assets
 - Repository: sgexir/maspic
-- Status: Initial infrastructure / placeholder
+- Hosting: Cloudflare Workers Static Assets
+- Languages: Persian (/) and English (/en/)
 
-## Development
+## Build
 
-Requires Node.js 20+.
+Requires Node.js 20+. No third-party runtime dependencies.
 
 ```bash
 npm run build
 ```
 
-Copies `public/` into `dist/`. The deployed placeholder intentionally has a `noindex` directive until the final website is ready.
+Copies `public/` into `dist/`. Cloudflare Workers Builds: `npm run build` then the existing static-assets deploy command. The package also provides `npm run deploy` using the Cloudflare CLI.
 
-## Cloudflare Workers Builds
+## Content
 
-- Build command: `npm run build`
-- Deploy command: `npx cf deploy ./dist` (when Cloudflare CLI is available)
-- Project: `maspic`
+Edit `public/index.html` and `public/en/index.html` together to maintain translation parity. Shared styling and interaction live in `public/assets/style.css`, `theme.js` and `app.js`.
+Project art is conceptual, not a screenshot; the hero is a generated abstract design asset, not a personal photograph. Local fonts are licensed under OFL; license notices are alongside the font files.
 
-The initial website is static and needs neither a database nor object storage. Avoid inserting invented credentials, resume facts, work history, or images.
+Career history, education, certifications, original photography and personal contact details must be supplied by the owner before publication. No contact submission is implemented. Both pages intentionally remain noindex and robots.txt blocks crawling during design review. Enable indexing only when the owner approves content.
+
+The site uses no analytics or third-party scripts. Theme preference is stored locally. The Cloudflare custom domain configuration is managed separately.
